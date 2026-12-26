@@ -1,8 +1,16 @@
 # Historic Map Viewer
 
-A public Irish place-time atlas. Search for a place, move through six historical Ordnance Survey series, compare past and present, and reveal nearby archaeology, architecture, maritime history, transport, sacred landscapes, and conservation evidence.
+**Which roads in your town were already there two centuries ago?**
 
-Live site: [historicmapviewer.vercel.app](https://historicmapviewer.vercel.app)
+[Explore the map of Ireland](https://historicmapviewer.vercel.app)
+
+![Central Dublin on the 1940–1942 War Office map, with clusters of nearby heritage records](docs/images/dublin-heritage.png)
+
+*Dublin in an earlier build. Historical mapping courtesy of the [National Library of Scotland](https://maps.nls.uk/). Basemap © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and [CARTO](https://carto.com/attributions).*
+
+Search for a townland in Irish or English. Pick one of six historic Ordnance Survey map series, then drag the divider across a familiar street. Switch on archaeology or architecture to find records near the features you spot. Open a record to see the original source.
+
+A blank map can mean several things. The viewer distinguishes a layer still loading, a gap in coverage and a source that has failed. Shared links preserve the comparison so someone else can investigate the same place.
 
 ## Product
 
